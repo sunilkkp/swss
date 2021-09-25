@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/swssapp.iml" filepath="$PROJECT_DIR$/.idea/modules/swssapp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1956804002/swssapp.@react-native-community_geolocation.iml" filepath="$PROJECT_DIR$/.idea/modules/1956804002/swssapp.@react-native-community_geolocation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/swssapp.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/swssapp.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/631338311/swssapp.react-native-async-storage_async-storage.iml" filepath="$PROJECT_DIR$/.idea/modules/631338311/swssapp.react-native-async-storage_async-storage.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-345535641/swssapp.react-native-community_checkbox.iml" filepath="$PROJECT_DIR$/.idea/modules/-345535641/swssapp.react-native-community_checkbox.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1956804002/swssapp.react-native-community_geolocation.iml" filepath="$PROJECT_DIR$/.idea/modules/1956804002/swssapp.react-native-community_geolocation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1662306207/swssapp.react-native-fs.iml" filepath="$PROJECT_DIR$/.idea/modules/1662306207/swssapp.react-native-fs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/452882676/swssapp.react-native-gesture-handler.iml" filepath="$PROJECT_DIR$/.idea/modules/452882676/swssapp.react-native-gesture-handler.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-951020377/swssapp.react-native-image-crop-picker.iml" filepath="$PROJECT_DIR$/.idea/modules/-951020377/swssapp.react-native-image-crop-picker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1679110510/swssapp.react-native-image-picker.iml" filepath="$PROJECT_DIR$/.idea/modules/-1679110510/swssapp.react-native-image-picker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-850608033/swssapp.react-native-maps.iml" filepath="$PROJECT_DIR$/.idea/modules/-850608033/swssapp.react-native-maps.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-985548559/swssapp.react-native-picker_picker.iml" filepath="$PROJECT_DIR$/.idea/modules/-985548559/swssapp.react-native-picker_picker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/819487912/swssapp.react-native-reanimated.iml" filepath="$PROJECT_DIR$/.idea/modules/819487912/swssapp.react-native-reanimated.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/2079923293/swssapp.react-native-safe-area-context.iml" filepath="$PROJECT_DIR$/.idea/modules/2079923293/swssapp.react-native-safe-area-context.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1692261557/swssapp.react-native-screens.iml" filepath="$PROJECT_DIR$/.idea/modules/1692261557/swssapp.react-native-screens.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-241780846/swssapp.react-native-svg.iml" filepath="$PROJECT_DIR$/.idea/modules/-241780846/swssapp.react-native-svg.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-53843102/swssapp.react-native-vector-icons.iml" filepath="$PROJECT_DIR$/.idea/modules/-53843102/swssapp.react-native-vector-icons.iml" />
+    </modules>
+  </component>
+</project>

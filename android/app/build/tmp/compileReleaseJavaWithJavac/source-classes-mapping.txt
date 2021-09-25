@@ -1,0 +1,9 @@
+com/swssapp/MainApplication.java
+ com.swssapp.MainApplication
+ com.swssapp.MainApplication$1
+com/swssapp/BuildConfig.java
+ com.swssapp.BuildConfig
+com/swssapp/MainActivity.java
+ com.swssapp.MainActivity
+com/facebook/react/PackageList.java
+ com.facebook.react.PackageList
